@@ -1,0 +1,109 @@
+Plumi Source-Available License (PSAL)
+Version 1.0
+
+Copyright © 2026 Plumi.
+All rights reserved except as expressly granted herein.
+
+
+1. DEFINITIONS
+
+"Software" refers to Plumi, including its original source code,
+compiled binaries, documentation, and associated materials
+covered by this license.
+
+
+2. PERMITTED USE
+
+Permission is hereby granted, free of charge, to any person
+obtaining a copy of the Software to:
+
+  - Download, install, and use the Software for personal,
+    non-commercial purposes.
+  - View, study, and inspect the source code.
+  - Compile and modify the Software for personal,
+    non-commercial use.
+  - Fork the official repository on GitHub as permitted by
+    GitHub's Terms of Service.
+  - Submit bug reports, suggestions, and contributions to
+    the official repository.
+
+
+3. RESTRICTIONS
+
+Except with prior written permission from the copyright
+holder, you may not:
+
+  - Sell, sublicense, rent, or commercially exploit the Software.
+  - Redistribute the Software or modified versions outside
+    the permitted GitHub functionality.
+  - Publish unofficial compiled releases or installers.
+  - Rebrand the Software or distribute it under another identity.
+  - Incorporate the Software's proprietary source code into
+    another distributed product.
+  - Remove or alter copyright, attribution, or licensing notices.
+  - Misrepresent the ownership or authorship of the Software.
+
+
+4. INTELLECTUAL PROPERTY AND BRANDING
+
+All rights in the original Plumi source code, name, logo,
+mascot, visual identity, and proprietary assets remain with
+their respective rights holders.
+
+No independent right to use, reproduce, modify, or distribute
+Plumi's branding is granted by this license, except as
+necessary for permitted use of the Software or permitted
+GitHub forks.
+
+
+5. CONTRIBUTIONS
+
+By intentionally submitting a contribution for inclusion in
+the Software, you grant the copyright holder a perpetual,
+worldwide, irrevocable, royalty-free, non-exclusive license
+to use, reproduce, modify, distribute, sublicense, and
+incorporate that contribution into Plumi, including future
+commercial versions.
+
+You represent that you have the necessary rights to grant
+this permission.
+
+
+6. THIRD-PARTY COMPONENTS
+
+Third-party libraries, dependencies, and assets remain subject
+to their respective licenses. Nothing in this license
+restricts rights independently granted under those licenses.
+
+
+7. TERMINATION
+
+The permissions granted under this license automatically
+terminate upon violation of its terms. Upon termination,
+you must cease exercising the permissions granted herein,
+except where otherwise permitted by applicable law.
+
+
+8. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, AND NON-INFRINGEMENT.
+
+
+9. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT
+SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE
+OR ITS USE.
+
+
+10. RESERVATION OF RIGHTS
+
+All rights not expressly granted under this license are
+reserved by their respective rights holders.
+
+For additional permissions, please contact the copyright
+holder through the official Plumi repository.
