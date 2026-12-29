@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "i18next": [
+        "./tools/windows/dictionary.ts"
+      ]
+    }
+  }
+}

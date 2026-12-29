@@ -1,0 +1,26 @@
+[package]
+name = "plumi"
+version = "0.2.1"
+edition = "2024"
+default-run = "plumi"
+autolib = false
+
+[build-dependencies]
+tauri-build = { version="2", features=[] }
+
+[dependencies]
+plumi-core = { path = "../../.." }
+tauri = { version = "2", features=["tray-icon","image-png"] }
+tauri-plugin-single-instance="2"
+tauri-plugin-window-state="2"
+tauri-plugin-autostart="2"
+tauri-plugin-notification="2"
+tauri-plugin-updater="2"
+serde_json="1"
+[features]
+custom-protocol=["tauri/custom-protocol"]
+[profile.release]
+opt-level="s"
+lto="thin"
+strip=true
+codegen-units=1

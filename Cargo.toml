@@ -1,0 +1,27 @@
+[package]
+name = "plumi-core"
+version = "0.2.1"
+edition = "2024"
+publish = false
+license-file = "LICENSE"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "host"
+path = "src/bin/host.rs"
+
+[dependencies]
+serde = { version="1", features=["derive"] }
+serde_json="1"
+tokio={version="1",features=["rt-multi-thread","macros","time","sync","net","io-util"]}
+reqwest={version="0.12",default-features=false,features=["json","rustls-tls"]}
+sha2="0.10"
+base64="0.22"
+getrandom="0.4"
+url="2"
+rfd="0.15"
+windows-registry="0.6"
+windows-sys={version="0.61",features=["Win32_Foundation","Win32_System_Diagnostics_ToolHelp","Win32_System_Threading","Win32_UI_Shell","Win32_UI_WindowsAndMessaging","Win32_System_Com","Win32_System_Registry","Win32_System_Environment"]}
+

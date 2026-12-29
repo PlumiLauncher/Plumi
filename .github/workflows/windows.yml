@@ -1,0 +1,22 @@
+name: Windows desktop
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install Rust components
+        run: rustup component add rustfmt clippy
+      - name: Run checks and build the installer
+        shell: pwsh
+        run: ./src/frontend/tools/windows/ci.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: plumi-windows-unsigned
+          path: src/frontend/src-tauri/target/release/bundle/nsis/*.exe
+          if-no-files-found: error
